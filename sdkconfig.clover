@@ -1,0 +1,4 @@
+CONFIG_MUSE_DEVICE_MODEL_ID="clover"
+CONFIG_MUSE_DEVICE_MODEL_NAME="Clover"
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="vendor/muse-gadget-sdk/esp32/partitions.csv"
+CONFIG_SECURE_BOOT_SIGNING_KEY="vendor/muse-gadget-sdk/esp32/dev_signing_key.pem"
